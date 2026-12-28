@@ -5,7 +5,7 @@ class Basics{
         // single line comments 
         /*multiline comments in java 
         ican write anything inside this  */
-        // DAta types 
+        // DAta types  primitive refers to the eight built-in, basic data types that hold raw values directly rather than references to objects
         // byte b = 11;       //-128 to 127 it occupies 8 bits of memory 
         // short s = 256;    //-32768 to 32767 and it occupies 16 bits of memory 
         // int a = 1000;   //-2^31 to 2^31-1 and it occupies 32 bits of memory 
@@ -27,9 +27,9 @@ class Basics{
 
         // Unary operators that operate on a single operand 
         // ++,--,!(Increment),(Decrement),(Logical NOT)
-        int a = -3;
-        int b = +a;
-        int c = -a;
+        // int a = -3;
+        // int b = +a;
+        // int c = -a;
         // System.out.println("b:"+b+" c:"+c+" d:"+a); // or use this System.out.printf("b: %d c: %d d: %d", b, c, a);
         // boolean v1 = true;
         // boolean v2 = !v1;
@@ -51,7 +51,21 @@ class Basics{
         // Ternary operators -->> condition ? first : second
         // int num5 = num2 > num1 ? num2 : num1;
         // System.out.println(num5);
-        // Strings in Java 
+
+        /*
+        • num2 > num1 (Condition): Java checks if this is true or false.
+        • ? num2 (First / True branch): If the condition is true, the expression evaluates to num2.
+        • : num1 (Second / False branch): If the condition is false, the expression evaluates to num1.
+        • int num5 = ...: That chosen value is stored in num5, and System.out.println(num5); prints whichever number was larger.
+        
+        */
+
+        /*
+        Strings in Java 
+        Strings are objects in Java, not primitives. They store text.
+        Immutable: Once created, a String object cannot be changed. Modifying it creates a new object. 
+        */
+
         String name = "R Nayana Deepthy";
         // System.out.println(name.length());  // string indexing starts from 0 
         // System.out.println(name.charAt(2));
@@ -99,19 +113,19 @@ class Basics{
         // } while (num!=10); // irrespective of while loop do will execute atleast once 
        // if condition is false while loop doesnt execute 
        // if u want to execute the while loop irrespective of the condition whetehr its true or flase atleast once then use do while loop 
-       /* Exception handling  try block is the place where there an exception ca happen  */
+       /* Exception handling  try block is the place where there an exception can happen  */
        /* Catch block is the place where excpetion is catched and showed what ecxpetion is it actually  */
        /* finally block will excute at the last no mather what exception occuured or not it allways executes  */
-       try {
-           int num1 = 15;
-           int num2 = 0;
-           int  num =  num1/num2;
-       } catch (Exception e) {
-        System.out.println("Exception occured is :"+e);
-       }
-       finally{
-        System.out.println("this block will always execute ");
-       }
+    //    try {
+    //        int num1 = 15;
+    //        int num2 = 0;
+    //        int  num =  num1/num2;
+    //    } catch (Exception e) {
+    //     System.out.println("Exception occured is :"+e);
+    //    }
+    //    finally{
+    //     System.out.println("this block will always execute ");
+    //    }
         
 
     }

@@ -21,23 +21,23 @@ public class Input_output {
         // sc.close();
 
         // TYpe casting 
-        // Implicit type casting 
+        // Implicit type casting -->> (Widening): Small type to large type (e.g., int to double). This happens automatically by the compiler. 
         // int x = 10;
         // double y = x;  
         // System.out.println(y);
 
         // when there is a case of data loss we need to use Explicit typecasting 
-        // explicit types casting means we are doing it Explicitly 
+        // explicit types casting means we are doing it Explicitly -->>(Widening): Small type to large type (e.g., int to double). This happens automatically by the compiler. 
         
         // double a = 15.46563;
         // int b = (int) a;
         // System.out.println(b);//--->> concerting big data to small data 
 
-        // final keyword -->> once fianl variable is declared we cannot reassingn the value of the variable 
+        // final keyword -->> once final variable is declared we cannot reassingn the value of the variable 
         // that gives the error in the code by the compiler 
         // final int c = 89;
         // System.out.println(c);
-       // arrays in java 
+       // arrays in java ->> Storing multiple values of the same type.
     //    int[] arr = new int[4];
     //    arr[0] = 2;
     //    arr[1] = 4;
@@ -126,16 +126,16 @@ public class Input_output {
         // -->> now lets see newest version of implementing the switch case statement 
         // here dont need to use break and u ca use arrown
         // switch(day){
-        //     case"Sunday","Saturday" -> System.out.println("8am");
-        //     case"Monday"-> System.out.println("6am");
+        //     case"Sunday","Saturday" -> System.out.println("6am");
+        //     case"Monday"-> System.out.println("8am");
         //     default->System.out.println("7am");
         // }
 
         // -->> in the newest version switch case can return the value and can be also used as a Expression
         String day = "Wed";
         String result = switch(day){
-            case"Sunday","Saturday" -> "8am";
-            case"Monday"-> "6am"; // break keyword no need to use ->> arrow takes care of the break automatically 
+            case"Sunday","Saturday" -> "6am";
+            case"Monday"-> "8am"; // break keyword no need to use ->> arrow takes care of the break automatically 
             default->"7am"; // no need to use return keyword it will return automatically 
 
         };
